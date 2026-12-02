@@ -1443,3 +1443,33 @@ button {
         font-size: 35px;
     }
 }
+
+
+/* Birthday name message */
+
+.birthday-name-message {
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -20px) scale(0.8);
+    width: 90%;
+    text-align: center;
+    font-size: clamp(2.2rem, 8vw, 5rem);
+    font-weight: 700;
+    color: white;
+    text-shadow:
+        0 0 10px rgba(255, 255, 255, 0.8),
+        0 0 25px rgba(255, 100, 200, 0.8),
+        0 0 45px rgba(100, 200, 255, 0.7);
+    opacity: 0;
+    animation: birthdayNameIn 1.2s ease forwards;
+    z-index: 50;
+    pointer-events: none;
+}
+
+@keyframes birthdayNameIn {
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(1);
+    }
+}
