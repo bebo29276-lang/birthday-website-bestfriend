@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Special Birthday Surprise 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     SCREEN 1 — COUNTDOWN
+===================================================== -->
+
+<section id="countdownScreen" class="screen active">
+
+    <div class="countdown-container">
+
+        <p class="countdown-label">
+            GET READY...
+        </p>
+
+        <div id="countdownNumber">3</div>
+
+        <p class="countdown-subtitle">
+            Something special is about to begin
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 2 — MYSTERIOUS WELCOME
+===================================================== -->
+
+<section id="mysteryScreen" class="screen">
+
+    <div class="floating-glow glow-one"></div>
+    <div class="floating-glow glow-two"></div>
+    <div class="floating-glow glow-three"></div>
+
+    <div class="mystery-container">
+
+        <div class="mystery-star">✦</div>
+
+        <p class="mystery-label">
+            A LITTLE SOMETHING FOR YOU
+        </p>
+
+        <h1 class="mystery-title">
+            Something special<br>
+            is waiting for you...
+        </h1>
+
+        <p class="mystery-text">
+            There is a little surprise hidden behind this door.
+        </p>
+
+        <button id="unlockBtn" class="luxury-button">
+            <span>🔐</span>
+            <span>Unlock the Surprise</span>
+            <span class="button-arrow">→</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 3 — CAKE
+===================================================== -->
+
+<section id="cakeScreen" class="screen">
+
+    <div class="cake-container">
+
+        <p class="section-label">
+            A LITTLE SURPRISE FOR YOU
+        </p>
+
+        <h2 class="cake-title">
+            Make a Wish ✨
+        </h2>
+
+        <!-- CAKE -->
+
+        <div class="cake">
+
+            <div class="candle">
+                <div class="wick"></div>
+                <div id="flame" class="flame"></div>
+            </div>
+
+            <div class="cake-top">
+                <div class="icing-drip drip-one"></div>
+                <div class="icing-drip drip-two"></div>
+                <div class="icing-drip drip-three"></div>
+            </div>
+
+            <div class="cake-body">
+                <div class="cake-stripe stripe-one"></div>
+                <div class="cake-stripe stripe-two"></div>
+                <div class="cake-stripe stripe-three"></div>
+            </div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+        <p class="wish-text">
+            Your birthday moment is waiting...
+        </p>
+
+        <button id="lightCandleBtn" class="luxury-button candle-button">
+            🕯️ Light Up the Candle
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 4 — CELEBRATION
+===================================================== -->
+
+<section id="celebrationScreen" class="screen celebration-screen">
+
+    <div id="balloonContainer"></div>
+    <div id="fireworkContainer"></div>
+    <div id="confettiContainer"></div>
+
+    <div class="celebration-content">
+
+        <div class="celebration-sparkle">✨</div>
+
+        <p class="section-label">
+            THE MOMENT HAS ARRIVED
+        </p>
+
+        <h1 class="celebration-title">
+            HAPPY BIRTHDAY!
+        </h1>
+
+        <p class="celebration-message">
+            May your day be filled with laughter,
+            happiness and beautiful memories. 🎉
+        </p>
+
+        <button id="cakeNextBtn" class="luxury-button">
+            Next
+            <span class="button-arrow">→</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 5 — CLOSED GREETING CARD
+===================================================== -->
+
+<section id="cardScreen" class="screen card-screen">
+
+    <div class="card-scene">
+
+        <div id="greetingCard" class="greeting-card">
+
+            <!-- INSIDE OF CARD -->
+
+            <div class="card-inside">
+
+                <!-- LEFT PAGE -->
+
+                <div class="card-page message-page">
+
+                    <div class="page-star">
+                        ✦
+                    </div>
+
+                    <p class="inside-small">
+                        A SPECIAL WISH
+                    </p>
+
+                    <h2>
+                        For Someone Special
+                    </h2>
+
+                    <div class="message-line"></div>
+
+                    <p class="birthday-message">
+                        Wishing you a birthday filled with
+                        happiness, laughter, wonderful moments
+                        and everything that makes you smile.
+                    </p>
+
+                    <p class="birthday-message">
+                        May this new year of your life bring you
+                        countless beautiful memories.
+                    </p>
+
+                    <div class="signature">
+                        With lots of wishes ❤️
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT PAGE -->
+
+                <div class="card-page photo-page">
+
+                    <div class="photo-frame">
+
+                        <!-- TEMPORARY PLACEHOLDER -->
+                        <img src="images/friend.jpg" alt="Birthday Photo">
+
+                    <p class="photo-caption">
+                        A beautiful memory
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FRONT COVER -->
+
+            <div class="card-cover">
+
+                <div class="cover-border"></div>
+
+                <div class="cover-top-decoration">
+                    ✦
+                </div>
+
+                <div class="cover-content">
+
+                    <div class="envelope-icon">
+                        💌
+                    </div>
+
+                    <p class="cover-small">
+                        A SPECIAL MESSAGE
+                    </p>
+
+                    <h2>
+                        Just For You
+                    </h2>
+
+                    <div class="cover-divider"></div>
+
+                    <button id="openCardBtn" class="open-button">
+                        OPEN
+                    </button>
+
+                </div>
+
+                <div class="cover-bottom-decoration">
+                    ✦
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 6 — FINAL
+===================================================== -->
+
+<section id="finalScreen" class="screen final-screen">
+
+    <div class="final-content">
+
+        <div class="final-stars">
+            ✦　✧　✦
+        </div>
+
+        <h1>
+            Once Again...
+        </h1>
+
+        <h2>
+            HAPPY BIRTHDAY! 🎂
+        </h2>
+
+        <p>
+            Hope this little surprise made your day
+            a little more special. ❤️
+        </p>
+
+        <div class="final-heart">
+            ♥
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<audio id="birthdayMusic" loop>
+
+    <!-- We will add your actual audio later -->
+
+    <source src="music/birthday.mp3" type="audio/mpeg">
+
+</audio>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
